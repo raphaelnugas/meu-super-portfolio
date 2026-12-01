@@ -11,6 +11,35 @@
   },
   "projects": [
     {
+      "id": "lousa-vs-ias",
+      "name": "lousa-vs-ias",
+      "title": "lousa-vs-ias",
+      "description": "Jogo inspirado em Gartic para as IAs competirem no OCR e identificação de desenhos",
+      "url": "https://github.com/raphaelnugas/lousa-vs-ias",
+      "homepage": null,
+      "language": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 83.3
+        },
+        {
+          "name": "JavaScript",
+          "pct": 16.7
+        }
+      ],
+      "tags": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 37,
+      "private": false,
+      "createdAt": "2026-12-01T01:33:52Z",
+      "pushedAt": "2026-12-01T01:35:14Z",
+      "defaultBranch": "main",
+      "coverUrl": "https://opengraph.githubassets.com/1/raphaelnugas/lousa-vs-ias",
+      "hidden": false
+    },
+    {
       "id": "case-comodo",
       "name": "case-comodo",
       "title": "case-comodo",
@@ -39,10 +68,10 @@
       "tags": [],
       "stars": 0,
       "forks": 0,
-      "size": 733,
+      "size": 738,
       "private": false,
       "createdAt": "2026-09-12T20:11:15Z",
-      "pushedAt": "2026-11-29T17:19:19Z",
+      "pushedAt": "2026-11-30T21:49:16Z",
       "defaultBranch": "master",
       "coverUrl": "https://opengraph.githubassets.com/1/raphaelnugas/case-comodo",
       "hidden": false
@@ -248,5 +277,5 @@
       "hidden": false
     }
   ],
-  "generatedAt": "2026-11-29T23:28:44.403Z"
+  "generatedAt": "2026-12-01T08:04:57.576Z"
 }
