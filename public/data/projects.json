@@ -11,35 +11,6 @@
   },
   "projects": [
     {
-      "id": "lousa-vs-ias",
-      "name": "lousa-vs-ias",
-      "title": "lousa-vs-ias",
-      "description": "Jogo inspirado em Gartic para as IAs competirem no OCR e identificação de desenhos",
-      "url": "https://github.com/raphaelnugas/lousa-vs-ias",
-      "homepage": null,
-      "language": "HTML",
-      "languages": [
-        {
-          "name": "HTML",
-          "pct": 83.3
-        },
-        {
-          "name": "JavaScript",
-          "pct": 16.7
-        }
-      ],
-      "tags": [],
-      "stars": 0,
-      "forks": 0,
-      "size": 37,
-      "private": false,
-      "createdAt": "2026-12-01T01:33:52Z",
-      "pushedAt": "2026-12-01T01:35:14Z",
-      "defaultBranch": "main",
-      "coverUrl": "https://opengraph.githubassets.com/1/raphaelnugas/lousa-vs-ias",
-      "hidden": false
-    },
-    {
       "id": "case-comodo",
       "name": "case-comodo",
       "title": "case-comodo",
@@ -68,12 +39,41 @@
       "tags": [],
       "stars": 0,
       "forks": 0,
-      "size": 738,
+      "size": 743,
       "private": false,
       "createdAt": "2026-09-12T20:11:15Z",
-      "pushedAt": "2026-11-30T21:49:16Z",
+      "pushedAt": "2026-12-02T06:22:05Z",
       "defaultBranch": "master",
       "coverUrl": "https://opengraph.githubassets.com/1/raphaelnugas/case-comodo",
+      "hidden": false
+    },
+    {
+      "id": "lousa-vs-ias",
+      "name": "lousa-vs-ias",
+      "title": "lousa-vs-ias",
+      "description": "Jogo inspirado em Gartic para as IAs competirem no OCR e identificação de desenhos",
+      "url": "https://github.com/raphaelnugas/lousa-vs-ias",
+      "homepage": null,
+      "language": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 66.2
+        },
+        {
+          "name": "JavaScript",
+          "pct": 33.8
+        }
+      ],
+      "tags": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 92,
+      "private": false,
+      "createdAt": "2026-12-01T01:33:52Z",
+      "pushedAt": "2026-12-02T02:20:54Z",
+      "defaultBranch": "main",
+      "coverUrl": "https://opengraph.githubassets.com/1/raphaelnugas/lousa-vs-ias",
       "hidden": false
     },
     {
@@ -277,5 +277,5 @@
       "hidden": false
     }
   ],
-  "generatedAt": "2026-12-01T08:04:57.576Z"
+  "generatedAt": "2026-12-02T09:43:28.774Z"
 }
