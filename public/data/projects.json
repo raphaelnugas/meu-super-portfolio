@@ -39,10 +39,10 @@
       "tags": [],
       "stars": 0,
       "forks": 0,
-      "size": 754,
+      "size": 758,
       "private": false,
       "createdAt": "2026-09-12T20:11:15Z",
-      "pushedAt": "2026-12-04T17:34:32Z",
+      "pushedAt": "2026-12-05T17:37:36Z",
       "defaultBranch": "master",
       "coverUrl": "https://opengraph.githubassets.com/1/raphaelnugas/case-comodo",
       "hidden": false
@@ -277,5 +277,5 @@
       "hidden": false
     }
   ],
-  "generatedAt": "2026-12-04T20:03:26.869Z"
+  "generatedAt": "2026-12-05T23:36:03.917Z"
 }
