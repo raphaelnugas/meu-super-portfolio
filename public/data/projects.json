@@ -39,10 +39,10 @@
       "tags": [],
       "stars": 0,
       "forks": 0,
-      "size": 777,
+      "size": 782,
       "private": false,
       "createdAt": "2026-09-12T20:11:15Z",
-      "pushedAt": "2026-12-09T23:47:38Z",
+      "pushedAt": "2026-12-11T02:11:59Z",
       "defaultBranch": "master",
       "coverUrl": "https://opengraph.githubassets.com/1/raphaelnugas/case-comodo",
       "hidden": false
@@ -107,6 +107,26 @@
       "pushedAt": "2026-10-09T23:39:49Z",
       "defaultBranch": "main",
       "coverUrl": "https://opengraph.githubassets.com/1/raphaelnugas/FalaBia",
+      "hidden": false
+    },
+    {
+      "id": "teclado-forense",
+      "name": "teclado-forense",
+      "title": "teclado-forense",
+      "description": "Técnica Forense para identificar o que está sendo digitado no celular sem a visão da tela",
+      "url": "https://github.com/raphaelnugas/teclado-forense",
+      "homepage": null,
+      "language": "Outros",
+      "languages": [],
+      "tags": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 0,
+      "private": false,
+      "createdAt": "2026-10-03T18:59:18Z",
+      "pushedAt": "2026-10-03T18:59:19Z",
+      "defaultBranch": "main",
+      "coverUrl": "https://opengraph.githubassets.com/1/raphaelnugas/teclado-forense",
       "hidden": false
     },
     {
@@ -230,7 +250,32 @@
       "defaultBranch": "main",
       "coverUrl": "https://opengraph.githubassets.com/1/raphaelnugas/glpi-mcp",
       "hidden": false
+    },
+    {
+      "id": "mycodes-for-langflow",
+      "name": "mycodes-for-langflow",
+      "title": "mycodes-for-langflow",
+      "description": "Meus códigos para usar no langflow",
+      "url": "https://github.com/raphaelnugas/mycodes-for-langflow",
+      "homepage": null,
+      "language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "pct": 100
+        }
+      ],
+      "tags": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 9,
+      "private": false,
+      "createdAt": "2024-11-25T16:44:45Z",
+      "pushedAt": "2024-11-25T16:48:38Z",
+      "defaultBranch": "main",
+      "coverUrl": "https://opengraph.githubassets.com/1/raphaelnugas/mycodes-for-langflow",
+      "hidden": false
     }
   ],
-  "generatedAt": "2026-12-10T11:58:58.525Z"
+  "generatedAt": "2026-12-11T05:21:36.670Z"
 }
